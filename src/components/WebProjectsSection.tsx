@@ -7,7 +7,7 @@ interface WebProjectsSectionProps {
   projects: WebProject[];
 }
 
-const CATEGORIES: WebProjectCategory[] = ['Semua', 'Full-Stack', 'Frontend', 'Sistem'];
+const CATEGORIES: WebProjectCategory[] = ['Semua', 'Full-Stack', 'Frontend'];
 
 export function WebProjectsSection({ projects }: WebProjectsSectionProps) {
   const [activeCategory, setActiveCategory] = useState<WebProjectCategory>('Semua');

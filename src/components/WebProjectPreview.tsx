@@ -115,6 +115,60 @@ export function WebProjectPreview({ project }: WebProjectPreviewProps) {
     );
   }
 
+  if (project.schematicVariant === 'animevault') {
+    return (
+      <div className="w-full h-full bg-[#111111] text-[#FAFAFA] p-4 sm:p-5 flex flex-col justify-between transition-transform duration-200 ease-out group-hover:scale-[1.03]">
+        <div className="flex items-center justify-between border-b border-[#2A2A2A] pb-2.5">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2 h-2 bg-[#002FA7] shrink-0" />
+            <span className="font-mono text-[11px] font-medium text-[#FAFAFA] truncate">
+              ANIMEVAULT — DATABASE &amp; KOLEKSI
+            </span>
+          </div>
+          <span className="font-mono text-[10px] text-[#8DA9FF] shrink-0">MULTI-SOURCE</span>
+        </div>
+
+        <div className="grid grid-cols-12 gap-2.5 my-3 flex-1">
+          <div className="col-span-7 bg-[#1B1B1B] border border-[#2A2A2A] rounded-[2px] p-3 flex flex-col justify-between">
+            <div className="space-y-1.5">
+              <span className="font-mono text-[9px] text-[#8DA9FF]">MAL · ANILIST · KITSU</span>
+              <p className="font-display text-xs font-semibold text-[#FAFAFA]">
+                Eksplor &amp; Tambah Koleksi
+              </p>
+              <div className="mt-2 px-2 py-1.5 bg-[#111111] border border-[#2A2A2A] font-mono text-[9px] text-[#999999] flex items-center justify-between">
+                <span>Cari judul anime...</span>
+                <span className="text-[#8DA9FF]">CARI</span>
+              </div>
+            </div>
+            <div className="pt-2 border-t border-[#2A2A2A] flex items-center justify-between font-mono text-[9px] text-[#999999]">
+              <span>FILTER GENRE</span>
+              <span className="text-[#FAFAFA]">JADWAL MUSIMAN</span>
+            </div>
+          </div>
+
+          <div className="col-span-5 bg-[#1B1B1B] border border-[#2A2A2A] rounded-[2px] p-2.5 flex flex-col justify-between">
+            <span className="font-mono text-[9px] text-[#999999]">FITUR UTAMA</span>
+            <div className="space-y-1.5 my-1">
+              {['Koleksi Pribadi', 'Tier List', 'Kuis & Sinopsis', 'Statistik'].map((item) => (
+                <div
+                  key={item}
+                  className="px-2 py-1 bg-[#111111] border border-[#2A2A2A] font-mono text-[9px] text-[#FAFAFA] truncate"
+                >
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between font-mono text-[10px] text-[#999999]">
+          <span>TOP RATING · AIRING · UPCOMING</span>
+          <span className="tabular-nums">FULL-STACK</span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="w-full h-full bg-[#F2F2F0] flex flex-col items-center justify-center p-6 text-center">
       <Layers size={28} strokeWidth={1.5} className="text-[#111111] mb-2" />

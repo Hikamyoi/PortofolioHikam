@@ -1,4 +1,4 @@
-export type WebProjectCategory = 'Semua' | 'Full-Stack' | 'Frontend' | 'Sistem';
+export type WebProjectCategory = 'Semua' | 'Full-Stack' | 'Frontend';
 export type GameEngineType = 'Semua Game' | 'Greenfoot (Java)' | 'Alice 3 (3D)';
 
 export interface DeveloperProfile {
@@ -30,7 +30,7 @@ export interface WebProject {
   summary: string;
   techStack: string[];
   imageUrl?: string;
-  schematicVariant?: 'sma-taallumul' | 'elevenicious' | 'foodrescue';
+  schematicVariant?: 'sma-taallumul' | 'elevenicious' | 'foodrescue' | 'animevault';
   liveDemoUrl: string;
   sourceCodeUrl: string;
   metricsLabel: string;
@@ -100,46 +100,61 @@ export const WEB_PROJECTS: WebProject[] = [
     indexNumber: '01',
     title: 'Website SMA Islam Ta`allumul Huda Bumiayu',
     year: '2025',
-    role: 'Pengembang Full-Stack',
-    category: 'Full-Stack',
+    role: 'Pengembang Frontend',
+    category: 'Frontend',
     summary:
-      'Menghadirkan pusat informasi sekolah yang terpadu untuk profil akademik, publikasi berita kegiatan, dan alur informasi pendaftaran peserta didik baru.',
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'PostgreSQL'],
+      'Menghadirkan antarmuka pusat informasi sekolah yang responsif untuk profil akademik, publikasi berita kegiatan, dan panduan pendaftaran peserta didik baru.',
+    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
     schematicVariant: 'sma-taallumul',
     liveDemoUrl: 'https://example.com/smath-bumiayu',
     sourceCodeUrl: 'https://github.com/Hikamyoi',
-    metricsLabel: 'Portal Informasi & PPDB Daring',
+    metricsLabel: 'Portal Informasi Sekolah (Frontend)',
   },
   {
     id: 'elevenicious',
     indexNumber: '02',
     title: 'Elevenicious',
     year: '2025',
-    role: 'Pengembang Frontend',
-    category: 'Frontend',
+    role: 'Pengembang Full-Stack',
+    category: 'Full-Stack',
     summary:
-      'Merancang etalase web kuliner yang bersih untuk menampilkan katalog menu unggulan, penyaringan kategori hidangan, dan alur pemesanan yang ringkas.',
-    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+      'Membangun aplikasi web kuliner ujung-ke-ujung dengan katalog menu interaktif, penyaringan kategori hidangan, pengelolaan data backend, dan alur pemesanan.',
+    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'PostgreSQL'],
     imageUrl: '/src/assets/images/web_showcase_civic_1796975139250.jpg',
     schematicVariant: 'elevenicious',
     liveDemoUrl: 'https://example.com/elevenicious',
     sourceCodeUrl: 'https://github.com/Hikamyoi',
-    metricsLabel: 'Katalog Menu & Pemesanan Cepat',
+    metricsLabel: 'Katalog Menu & Pemesanan (Full-Stack)',
   },
   {
     id: 'foodrescue',
     indexNumber: '03',
     title: 'FoodRescue',
     year: '2024',
-    role: 'Perancang Sistem Web',
-    category: 'Sistem',
+    role: 'Pengembang Full-Stack',
+    category: 'Full-Stack',
     summary:
-      'Menghubungkan penyedia makanan berlebih yang masih layak konsumsi dengan penerima manfaat melalui pencatatan stok donasi dan status distribusi waktu nyata.',
-    techStack: ['TypeScript', 'React', 'Express', 'REST API', 'PostgreSQL'],
+      'Menghubungkan penyedia makanan berlebih yang masih layak konsumsi dengan penerima manfaat melalui pencatatan stok donasi backend dan antarmuka distribusi.',
+    techStack: ['React', 'TypeScript', 'Express', 'REST API', 'PostgreSQL'],
     schematicVariant: 'foodrescue',
     liveDemoUrl: 'https://example.com/foodrescue',
     sourceCodeUrl: 'https://github.com/Hikamyoi',
-    metricsLabel: 'Penyaluran Pangan Berkelanjutan',
+    metricsLabel: 'Penyaluran Pangan (Full-Stack)',
+  },
+  {
+    id: 'animevault',
+    indexNumber: '04',
+    title: 'AnimeVault',
+    year: '2026',
+    role: 'Pengembang Full-Stack',
+    category: 'Full-Stack',
+    summary:
+      'Platform koleksi dan katalog anime multi-sumber (MyAnimeList, AniList, Kitsu) lengkap dengan filter genre, jadwal musiman, penyusun tier list, statistik, dan kuis.',
+    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API', 'Node.js'],
+    schematicVariant: 'animevault',
+    liveDemoUrl: 'https://example.com/animevault',
+    sourceCodeUrl: 'https://github.com/Hikamyoi',
+    metricsLabel: 'Koleksi, Tier List & Kuis Anime',
   },
 ];
 
@@ -260,7 +275,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     role: 'Pengembang Web & Proyek Mandiri',
     organization: 'Proyek Klien & Inisiatif Digital',
     summary:
-      'Merancang dan membangun Website SMA Islam Ta`allumul Huda Bumiayu, Elevenicious, serta sistem web FoodRescue dengan fokus pada kejelasan informasi dan kemudahan akses pengguna.',
+      'Merancang dan membangun Website SMA Islam Ta`allumul Huda Bumiayu (frontend), Elevenicious, FoodRescue, serta AnimeVault (full-stack) dengan fokus pada kejelasan informasi dan kemudahan akses pengguna.',
   },
   {
     period: '2024 — 2025',
