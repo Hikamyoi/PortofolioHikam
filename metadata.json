@@ -1,0 +1,6 @@
+{
+  "name": "Raka Pratama — Portofolio Pengembang Web & Pembuat Game",
+  "description": "Portofolio pribadi pengembang web full-stack dan pembuat game interaktif berbasis Greenfoot (Java) dan Alice 3 (3D).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
