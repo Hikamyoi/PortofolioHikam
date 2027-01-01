@@ -16,7 +16,7 @@ export function WebProjectPreview({ project }: WebProjectPreviewProps) {
         alt={`Pratinjau antarmuka ${project.title}`}
         referrerPolicy="no-referrer"
         onError={() => setImgError(true)}
-        className="w-full h-full object-cover transition-transform duration-200 ease-out group-hover:scale-[1.03]"
+        className="w-full h-full object-cover object-top transition-transform duration-200 ease-out group-hover:scale-[1.03]"
       />
     );
   }

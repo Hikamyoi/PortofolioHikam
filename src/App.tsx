@@ -18,9 +18,9 @@ export default function App() {
       <Header profile={DEVELOPER_PROFILE} />
       <main className="flex-1">
         <HeroSection profile={DEVELOPER_PROFILE} />
+        <AboutSection capabilities={CAPABILITIES} experiences={EXPERIENCE_TIMELINE} />
         <WebProjectsSection projects={WEB_PROJECTS} />
         <GameArchiveSection games={GAME_PROJECTS} />
-        <AboutSection capabilities={CAPABILITIES} experiences={EXPERIENCE_TIMELINE} />
       </main>
       <Footer profile={DEVELOPER_PROFILE} />
     </div>

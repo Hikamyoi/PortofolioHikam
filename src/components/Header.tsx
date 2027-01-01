@@ -7,9 +7,9 @@ interface HeaderProps {
 }
 
 const NAV_ITEMS = [
+  { label: 'Tentang', href: '#tentang' },
   { label: 'Karya Web', href: '#karya' },
   { label: 'Arsip Game', href: '#game' },
-  { label: 'Tentang', href: '#tentang' },
   { label: 'Kontak', href: '#kontak' },
 ];
 
